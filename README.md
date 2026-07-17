@@ -1,6 +1,14 @@
 # Mark Signals
 
-Market intelligence from public records.
+Focused tools and source-linked research.
+
+## RunCue
+
+A browser timer and cue board for live webinars. The producer controls the clock and private cues while the speaker uses a separate clean link.
+
+- [Try the 15-minute demo](https://runcue.fly.dev/launch?utm_source=github_profile&utm_medium=owned_profile&utm_campaign=runcue_launch)
+- Pro is $19/month; Team is $49/month
+- No signup, card, or installation for the demo
 
 ## Orthopedic Clearance Signal
 
